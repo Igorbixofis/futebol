@@ -1,0 +1,30 @@
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header nav{
+    display: flex;
+    gap: 32px;
+}
+
+header nav a{
+    text-decoration: none;
+    color:#00537f;
+}
+
+header button {
+   display: flex;
+padding: 8px 20px;
+justify-content: center;
+align-items: center;
+gap: 8px;
+background-color: #0677b4;
+border-radius: 10px;
+color: azure;
+
+}
+img a {
+    width: 1440px ;
+}
