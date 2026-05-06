@@ -1,0 +1,92 @@
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header nav{
+    display: flex;
+    gap: 32px;
+}
+
+header nav a{
+    text-decoration: none;
+    color:#00537f;
+}
+
+header button {
+   display: flex;
+padding: 8px 20px;
+justify-content: center;
+align-items: center;
+gap: 8px;
+background-color: #0677b4;
+border-radius: 10px;
+color: azure;
+
+}
+
+.imagem{
+    object-fit: cover;
+
+    width: 100%;
+    height: 100dvh;
+}
+
+.imagem img a {
+    width: 1430px ;
+}
+
+.noticias {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 112px 64px 112px 64px;
+    background: linear-gradient(to bottom, #001126, #28C8FF);
+    
+}
+.newsletter {
+    justify-content: space-between;
+    align-items: center;
+    color: #000;
+    display: flex;
+    width: 1280px;
+    height: 518px;
+    padding: 112 px 64px 112px 64px;
+     
+}
+
+.cuidado {
+    color:black;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cuidado h2{ 
+    font-weight: 900;
+    color: #007AFF;
+}
+.cuidado p{
+    color: white;
+}
+
+.cuidado input{
+    border-radius: 10px;
+    width: 405px;
+    height: 48px;
+}
+.cuidado button {
+    background-color: #007AFF;
+    color: aliceblue;
+    border-radius: 10;
+    width: 92px;
+    height: 48px;
+}
+
+main{
+  width: 100%;
+  height: 100vh;
+   background: linear-gradient(to bottom, #001126, #28C8FF); 
+}
